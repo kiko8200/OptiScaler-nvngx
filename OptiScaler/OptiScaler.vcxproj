@@ -315,9 +315,6 @@
     <Library Include="vulkan\vulkan-1.lib" />
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="OptiScaler.rc" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="Source.def" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
